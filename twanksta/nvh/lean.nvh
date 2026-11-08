@@ -168773,6 +168773,19 @@ entry: turītun
     desc: ēn sin [turėti savyje MK]
 entry: turītun ēn sin
   id: turītun_ēn_sin
+  paradigm: 137
+  label: MK
+  sense:
+    en: to contain (comprise)
+    de: enthalten
+    lt: turėti savyje
+    lv: saturēt (sevī)
+    pl: zawierać
+    ru: содержатъ (заключатъ в себе)
+  legacy:
+    desc: [turėti savyje MK]
+entry: turītun en sebbei
+  id: turītun_en_sebbei
   pos: verb
   paradigm: 137
   label: MK
@@ -168783,73 +168796,73 @@ entry: turītun ēn sin
     lv: saturēt (sevī)
     pl: zawierać
     ru: содержатъ (заключатъ в себе)
-  inflectedForm: turitun enīsei
+  inflectedForm: turitun en seīsei
     tag: opt
-  inflectedForm: turitun enīwuns
+  inflectedForm: turitun en seīwuns
     tag: part.prf.act.msc.sg.nom
-  inflectedForm: turītans en sin
+  inflectedForm: turītans en sebbei
     tag: part.prf.pss.fem.pl.acc
-  inflectedForm: turitāmans en sin
+  inflectedForm: turitāmans en sebbei
     tag: part.prf.pss.fem.pl.dat
-  inflectedForm: turītan en sin
+  inflectedForm: turītan en sebbei
     tag: part.prf.pss.fem.pl.gen
-  inflectedForm: turītas en sin
+  inflectedForm: turītas en sebbei
     tag: part.prf.pss.fem.pl.nom
-  inflectedForm: turītan en sin
+  inflectedForm: turītan en sebbei
     tag: part.prf.pss.fem.sg.acc
-  inflectedForm: turītai en sin
+  inflectedForm: turītai en sebbei
     tag: part.prf.pss.fem.sg.dat
-  inflectedForm: turītas en sin
+  inflectedForm: turītas en sebbei
     tag: part.prf.pss.fem.sg.gen
-  inflectedForm: turitā en sin
+  inflectedForm: turitā en sebbei
     tag: part.prf.pss.fem.sg.nom
-  inflectedForm: turītans en sin
+  inflectedForm: turītans en sebbei
     tag: part.prf.pss.msc.pl.acc
-  inflectedForm: turitammans en sin
+  inflectedForm: turitammans en sebbei
     tag: part.prf.pss.msc.pl.dat
-  inflectedForm: turītan en sin
+  inflectedForm: turītan en sebbei
     tag: part.prf.pss.msc.pl.gen
-  inflectedForm: turitāi en sin
+  inflectedForm: turitāi en sebbei
     tag: part.prf.pss.msc.pl.nom
-  inflectedForm: turītan en sin
+  inflectedForm: turītan en sebbei
     tag: part.prf.pss.msc.sg.acc
-  inflectedForm: turītasmu en sin
+  inflectedForm: turītasmu en sebbei
     tag: part.prf.pss.msc.sg.dat
-  inflectedForm: turītas en sin
+  inflectedForm: turītas en sebbei
     tag: part.prf.pss.msc.sg.gen
-  inflectedForm: turīts en sin
+  inflectedForm: turīts en sebbei
     tag: part.prf.pss.msc.sg.nom
-  inflectedForm: turītans en sin
+  inflectedForm: turītans en sebbei
     tag: part.prf.pss.neu.pl.acc
-  inflectedForm: turitammans en sin
+  inflectedForm: turitammans en sebbei
     tag: part.prf.pss.neu.pl.dat
-  inflectedForm: turītan en sin
+  inflectedForm: turītan en sebbei
     tag: part.prf.pss.neu.pl.gen
-  inflectedForm: turitāi en sin
+  inflectedForm: turitāi en sebbei
     tag: part.prf.pss.neu.pl.nom
-  inflectedForm: turītan en sin
+  inflectedForm: turītan en sebbei
     tag: part.prf.pss.neu.sg.acc
-  inflectedForm: turītasmu en sin
+  inflectedForm: turītasmu en sebbei
     tag: part.prf.pss.neu.sg.dat
-  inflectedForm: turītas en sin
+  inflectedForm: turītas en sebbei
     tag: part.prf.pss.neu.sg.gen
-  inflectedForm: turītan en sin
+  inflectedForm: turītan en sebbei
     tag: part.prf.pss.neu.sg.nom
-  inflectedForm: turītun ēn ntjāmans
+  inflectedForm: turītun en sebntjāmans
     tag: part.prs.act.fem.pl.dat
-  inflectedForm: turītun ēn ntī
+  inflectedForm: turītun en sebntī
     tag: part.prs.act.fem.sg.nom
-  inflectedForm: turītun ēn ntimmans
+  inflectedForm: turītun en sebntimmans
     tag: part.prs.act.msc.pl.dat
-  inflectedForm: turītun ēn nts
+  inflectedForm: turītun en sebnts
     tag: part.prs.act.msc.sg.nom
-  inflectedForm: turītun ēn ntimmans
+  inflectedForm: turītun en sebntimmans
     tag: part.prs.act.neu.pl.dat
-  inflectedForm: turītun ē�i
+  inflectedForm: turītun en ssi
     tag: prs.sp3
-  inflectedForm: turitun eēi
+  inflectedForm: turitun en sēi
     tag: prt.sp3
-  inflectedForm: turītun ēn lai
+  inflectedForm: turītun en seblai
     tag: subj.sp3
   legacy:
     desc: [turėti savyje MK]
