@@ -23159,8 +23159,8 @@ entry: pāusains
     ru: половинчатый
   legacy:
     desc: aj [Pāusan drv]
-entry: ausītun
-  id: ausītun
+entry: ausētun
+  id: ausētun
   pos: verb
   paradigm: 108
   label: DRV
@@ -23177,57 +23177,16 @@ entry: ausītun
     pl: odłączać
     ru: отсоединитъ
     ru: отсоединять
+  inflectedForm: ausijjuns
+    tag: part.prf.act.msc.sg.nom
+  inflectedForm: ausejānts
+    tag: part.prs.act.msc.sg.nom
+  inflectedForm: ausejja
+    tag: prs.sp3
+  inflectedForm: ausijja
+    tag: prt.sp3
   legacy:
     desc: (ezze DAT) [Sītun DRV]
-entry: klausītun
-  id: klausītun
-  pos: verb
-  paradigm: 134
-  sense:
-    en: to listen
-    en: to obey
-    de: horen
-    de: erhoren
-    de: gehorchen
-    lt: klausyti
-    lv: klausīties
-    lv: klausīt
-    pl: słuchać
-    ru: слушать
-    ru: слушаться
-  legacy:
-    desc: [klausiton 57]
-entry: paklausītun
-  id: paklausītun
-  pos: verb
-  paradigm: 134
-  label: drv
-  sense:
-    en: to hear out
-    de: erhoren
-    lt: išklausyti
-    lv: uzklausīt
-    pl: wysłuchać
-    ru: выслушать
-  legacy:
-    desc: [poklausijsnan 121 drv]
-entry: perklausītun
-  id: perklausītun
-  pos: verb
-  paradigm: 134
-  label: MK
-  sense:
-    en: to wiestion (to poll)
-    en: to poll (to question)
-    de: verhören
-    lt: apklausyti
-    lv: izdarīt aptauju
-    lv: izjautāt
-    pl: wypytywać
-    ru: опросить
-    ru: опрашивать
-  legacy:
-    desc: [verhören, perklausyti MK]
 entry: autengīnsenis
   id: autengīnsenis
   pos: noun
@@ -87846,6 +87805,55 @@ entry: klausītla
     ru: телефонная трубка
   legacy:
     desc: [āukla + klausītun JS]
+entry: klausītun
+  id: klausītun
+  pos: verb
+  paradigm: 134
+  sense:
+    en: to listen
+    en: to obey
+    de: horen
+    de: erhoren
+    de: gehorchen
+    lt: klausyti
+    lv: klausīties
+    lv: klausīt
+    pl: słuchać
+    ru: слушать
+    ru: слушаться
+  legacy:
+    desc: [klausiton 57]
+entry: paklausītun
+  id: paklausītun
+  pos: verb
+  paradigm: 134
+  label: drv
+  sense:
+    en: to hear out
+    de: erhoren
+    lt: išklausyti
+    lv: uzklausīt
+    pl: wysłuchać
+    ru: выслушать
+  legacy:
+    desc: [poklausijsnan 121 drv]
+entry: perklausītun
+  id: perklausītun
+  pos: verb
+  paradigm: 134
+  label: MK
+  sense:
+    en: to wiestion (to poll)
+    en: to poll (to question)
+    de: verhören
+    lt: apklausyti
+    lv: izdarīt aptauju
+    lv: izjautāt
+    pl: wypytywać
+    ru: опросить
+    ru: опрашивать
+  legacy:
+    desc: [verhören, perklausyti MK]
 entry: klausīweniks
   id: klausīweniks
   pos: noun
