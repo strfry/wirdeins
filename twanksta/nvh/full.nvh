@@ -686083,6 +686083,42 @@ entry: sālini
     tag: pl.acc
   legacy:
     desc: [Sāls DRV MK]
+entry: sālpā
+  id: sālpā
+  pos: noun
+  gender: fem
+  paradigm: 46
+  sense:
+    en: shaggy hair
+    de: Zotteln
+    lt: gauras
+    lt: gaurai
+    lt: pluska (plaukų kuokštas)
+    lv: pinkas
+    pl: kłaki
+    pl: kudły
+    pl: kudłate włosy
+    ru: космы
+    ru: кудлы
+    ru: лохмы
+  inflectedForm: salpā
+    tag: sg.nom
+  inflectedForm: sālpas
+    tag: pl.nom
+  inflectedForm: sālpas
+    tag: sg.gen
+  inflectedForm: sālpan
+    tag: pl.gen
+  inflectedForm: sālpai
+    tag: sg.dat
+  inflectedForm: salpāmans
+    tag: pl.dat
+  inflectedForm: sālpan
+    tag: sg.acc
+  inflectedForm: sālpans
+    tag: pl.acc
+  legacy:
+    desc: [selpis, salpa, suplītis=sapelītis, selpė, selpis, sl. slap- "sūkurys"]
 entry: sāltē
   id: sāltē
   pos: noun
