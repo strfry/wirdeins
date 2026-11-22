@@ -632152,6 +632152,39 @@ entry: saltan
     tag: pl.acc
   legacy:
     desc: subst aj av nom acc [Saltan drv]
+entry: saltanāsis
+  id: saltanāsis
+  pos: noun
+  gender: masc
+  paradigm: 40
+  sense:
+    en: dumplings
+    de: Pirogge
+    lt: virtiniai
+    lt: virtinukai
+    lt: šaltanosiai
+    lv: vareņiki
+    pl: pierogi
+    ru: вареник
+  inflectedForm: saltanāsis
+    tag: sg.nom
+  inflectedForm: saltanāsjai
+    tag: pl.nom
+  inflectedForm: saltanāsjas
+    tag: sg.gen
+  inflectedForm: saltanāsjan
+    tag: pl.gen
+  inflectedForm: saltanāsju
+    tag: sg.dat
+  inflectedForm: saltanāsjamans
+    tag: pl.dat
+  inflectedForm: saltanāsjan
+    tag: sg.acc
+  inflectedForm: saltanāsjans
+    tag: pl.acc
+  legacy:
+    desc: [Schaltenôs, šaltanosiai ]
+    article: <p>En Prūsai saltanāsjai deznimais ast lūgikai sen wagāinan, wāgans anga glumzdin.</p>\n<p> </p>
 entry: salto
   id: salto
   pos: noun
@@ -755233,6 +755266,33 @@ entry: zalwijja
     tag: pl.acc
   legacy:
     desc: [salvī MK]
+entry: zambraūka
+  id: zambraūka
+  pos: noun
+  gender: fem
+  paradigm: 45
+  sense:
+    lt: stumbražolė
+    ru: зубровка
+  inflectedForm: zambraūka
+    tag: sg.nom
+  inflectedForm: zambraūkas
+    tag: pl.nom
+  inflectedForm: zambraūkas
+    tag: sg.gen
+  inflectedForm: zambraūkan
+    tag: pl.gen
+  inflectedForm: zambraūkai
+    tag: sg.dat
+  inflectedForm: zambraūkamans
+    tag: pl.dat
+  inflectedForm: zambraūkan
+    tag: sg.acc
+  inflectedForm: zambraūkans
+    tag: pl.acc
+  legacy:
+    desc: [zambrs, зуброўка]
+    article: <p>Kitāi emnes: Mērgan zālis, Māras zālis, zambrazālis.</p>\n<p>Miksiskai en Prūsai: margengras</p>
 entry: zambrs
   id: zambrs
   pos: noun

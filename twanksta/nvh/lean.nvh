@@ -147594,6 +147594,23 @@ entry: saltan
     ru: холод
   legacy:
     desc: subst aj av nom acc [Saltan drv]
+entry: saltanāsis
+  id: saltanāsis
+  pos: noun
+  gender: masc
+  paradigm: 40
+  sense:
+    en: dumplings
+    de: Pirogge
+    lt: virtiniai
+    lt: virtinukai
+    lt: šaltanosiai
+    lv: vareņiki
+    pl: pierogi
+    ru: вареник
+  legacy:
+    desc: [Schaltenôs, šaltanosiai ]
+    article: <p>En Prūsai saltanāsjai deznimais ast lūgikai sen wagāinan, wāgans anga glumzdin.</p>\n<p> </p>
 entry: salto
   id: salto
   pos: noun
@@ -180047,6 +180064,17 @@ entry: zalwijja
     ru: шалфей
   legacy:
     desc: [salvī MK]
+entry: zambraūka
+  id: zambraūka
+  pos: noun
+  gender: fem
+  paradigm: 45
+  sense:
+    lt: stumbražolė
+    ru: зубровка
+  legacy:
+    desc: [zambrs, зуброўка]
+    article: <p>Kitāi emnes: Mērgan zālis, Māras zālis, zambrazālis.</p>\n<p>Miksiskai en Prūsai: margengras</p>
 entry: zambrs
   id: zambrs
   pos: noun
