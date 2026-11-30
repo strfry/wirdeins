@@ -180490,6 +180490,23 @@ entry: zemmis āgā
     tag: sg.nom
   legacy:
     desc: [Erdbeere + žemuogė + poziomka MK]
+entry: zemmuwā
+  id: zemmuwā
+  pos: noun
+  gender: fem
+  paradigm: 46
+  sense:
+    en: lowland
+    de: Niederung
+    de: Tiefebene
+    de: Tiefland
+    lt: žemuma
+    lv: zemiene
+    pl: nizina
+    ru: низменность
+    ru: низина
+  legacy:
+    desc: [zems, līguwa, giluwā]
 entry: zems
   id: zems
   pos: adj

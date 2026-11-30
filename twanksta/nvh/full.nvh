@@ -756422,6 +756422,39 @@ entry: zemmis āgā
     tag: pl.acc
   legacy:
     desc: [Erdbeere + žemuogė + poziomka MK]
+entry: zemmuwā
+  id: zemmuwā
+  pos: noun
+  gender: fem
+  paradigm: 46
+  sense:
+    en: lowland
+    de: Niederung
+    de: Tiefebene
+    de: Tiefland
+    lt: žemuma
+    lv: zemiene
+    pl: nizina
+    ru: низменность
+    ru: низина
+  inflectedForm: zemuwā
+    tag: sg.nom
+  inflectedForm: zemmuwas
+    tag: pl.nom
+  inflectedForm: zemmuwas
+    tag: sg.gen
+  inflectedForm: zemmuwan
+    tag: pl.gen
+  inflectedForm: zemmuwai
+    tag: sg.dat
+  inflectedForm: zemuwāmans
+    tag: pl.dat
+  inflectedForm: zemmuwan
+    tag: sg.acc
+  inflectedForm: zemmuwans
+    tag: pl.acc
+  legacy:
+    desc: [zems, līguwa, giluwā]
 entry: zems
   id: zems
   pos: adj
