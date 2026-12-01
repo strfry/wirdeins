@@ -683303,9 +683303,13 @@ entry: swerreps
     en: stallion for tourneys
     de: Hengst (für Turniere)
     lt: žirgas (turnyrinis)
+    lt: eržilas
     lv: zirgs (turnīriem)
+    lv: ērzelis
     pl: rumak (dla turniejów)
+    pl: ogier
     ru: конь (турнирный)
+    ru: жеребец
   inflectedForm: swerreps
     tag: sg.nom
   inflectedForm: swerrepai
@@ -683334,9 +683338,13 @@ entry: swerrjapis
     en: stallion for tourneys
     de: Hengst (fur Turniere)
     lt: žirgas (turnyrinis)
+    lt: eržilas
     lv: zirgs (turnīriem)
+    lv: ērzelis
     pl: rumak (dla turniejów)
+    pl: ogier
     ru: конь (турнирный)
+    ru: жеребец
   inflectedForm: swerrjapis
     tag: sg.nom
   inflectedForm: swerrjapjai

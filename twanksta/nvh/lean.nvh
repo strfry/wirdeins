@@ -161041,9 +161041,13 @@ entry: swerreps
     en: stallion for tourneys
     de: Hengst (für Turniere)
     lt: žirgas (turnyrinis)
+    lt: eržilas
     lv: zirgs (turnīriem)
+    lv: ērzelis
     pl: rumak (dla turniejów)
+    pl: ogier
     ru: конь (турнирный)
+    ru: жеребец
   legacy:
     desc: [Sweriapis E 431]
 entry: swerrjapis
@@ -161056,9 +161060,13 @@ entry: swerrjapis
     en: stallion for tourneys
     de: Hengst (fur Turniere)
     lt: žirgas (turnyrinis)
+    lt: eržilas
     lv: zirgs (turnīriem)
+    lv: ērzelis
     pl: rumak (dla turniejów)
+    pl: ogier
     ru: конь (турнирный)
+    ru: жеребец
   legacy:
     desc: [Sweriapis E 431]
 entry: swettis
