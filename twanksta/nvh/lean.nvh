@@ -4291,8 +4291,6 @@ entry: luks
     desc: m [Luckis E 640]
 entry: ljukss
   id: ljukss
-  pos: noun
-  gender: masc
   paradigm: 32
   label: MK
   sense:
@@ -4322,7 +4320,6 @@ entry: Luksemburgan
     desc: [Luxemburg MK]
 entry: luksewingis
   id: luksewingis
-  pos: adj
   paradigm: 27
   label: drv
   sense:
@@ -4333,14 +4330,6 @@ entry: luksewingis
     lv: grezns
     pl: przepyszny
     ru: роскошный
-  inflectedForm: luksewingi
-    tag: neu.sg.acc
-  inflectedForm: luksewingjan
-    tag: neu.sg.acc
-  inflectedForm: luksewingi
-    tag: neu.sg.nom
-  inflectedForm: luksewingjan
-    tag: neu.sg.nom
   legacy:
     desc: [Luksus drv]
 entry: gailuks
@@ -77464,6 +77453,25 @@ entry: izkabīntun
     ru: вывешивать
   legacy:
     desc: [Kabīntun drv]
+entry: izkabītla
+  id: izkabītla
+  pos: noun
+  gender: fem
+  paradigm: 45
+  sense:
+    en: shop sign
+    en: door plaque
+    de: Schild
+    de: Ladenschild
+    de: Steckschild
+    de: Nasenschild
+    de: Aushängetafel
+    lt: iškaba
+    lv: izkārtne
+    pl: szyld
+    ru: вывеска
+  legacy:
+    desc: [kabītwei, iškaba]
 entry: izkaptun
   id: izkaptun
   pos: verb
@@ -129002,6 +129010,44 @@ entry: perleīsnā
     ru: переливание (переливание крови)
   legacy:
     desc: krāujas perlaisnā [Perlaītun DRV]
+entry: perlāima
+  id: perlāima
+  pos: noun
+  gender: fem
+  paradigm: 45
+  sense:
+    en: luxury
+    de: Luxus
+    de: Pracht
+    lt: prabanga
+    lv: greznums
+    pl: przepych
+    ru: роскошь
+  legacy:
+    desc: [lāims, perarwi, per lāims, palaima]
+entry: perlāimawingis
+  id: perlāimawingis
+  pos: adj
+  paradigm: 27
+  label: drv
+  sense:
+    en: luxurious
+    de: prunkvoll
+    lt: ištaigingas
+    lt: prabangus
+    lv: grezns
+    pl: przepyszny
+    ru: роскошный
+  inflectedForm: perlāimawingi
+    tag: neu.sg.acc
+  inflectedForm: perlāimawingjan
+    tag: neu.sg.acc
+  inflectedForm: perlāimawingi
+    tag: neu.sg.nom
+  inflectedForm: perlāimawingjan
+    tag: neu.sg.nom
+  legacy:
+    desc: [Luksus drv]
 entry: perlānke
   id: perlānke
   label: variantSkeleton

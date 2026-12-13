@@ -9567,8 +9567,6 @@ entry: luks
     desc: m [Luckis E 640]
 entry: ljukss
   id: ljukss
-  pos: noun
-  gender: masc
   paradigm: 32
   label: MK
   sense:
@@ -9579,22 +9577,6 @@ entry: ljukss
     lv: greznums
     pl: przepych
     ru: роскошь
-  inflectedForm: ljukss
-    tag: sg.nom
-  inflectedForm: ljuksai
-    tag: pl.nom
-  inflectedForm: ljuksas
-    tag: sg.gen
-  inflectedForm: ljuksan
-    tag: pl.gen
-  inflectedForm: ljuksu
-    tag: sg.dat
-  inflectedForm: ljuksamans
-    tag: pl.dat
-  inflectedForm: ljuksan
-    tag: sg.acc
-  inflectedForm: ljuksans
-    tag: pl.acc
   legacy:
     desc: gen luksas [Luxus MK]
 entry: Luksemburgan
@@ -9630,7 +9612,6 @@ entry: Luksemburgan
     desc: [Luxemburg MK]
 entry: luksewingis
   id: luksewingis
-  pos: adj
   paradigm: 27
   label: drv
   sense:
@@ -9641,160 +9622,6 @@ entry: luksewingis
     lv: grezns
     pl: przepyszny
     ru: роскошный
-  inflectedForm: luksewingis
-    tag: msc.sg.nom
-  inflectedForm: luksewingjai
-    tag: msc.pl.nom
-  inflectedForm: luksewingjas
-    tag: msc.sg.gen
-  inflectedForm: luksewingjan
-    tag: msc.pl.gen
-  inflectedForm: luksewingjasmu
-    tag: msc.sg.dat
-  inflectedForm: luksewingjamans
-    tag: msc.pl.dat
-  inflectedForm: luksewingjan
-    tag: msc.sg.acc
-  inflectedForm: luksewingjans
-    tag: msc.pl.acc
-  inflectedForm: luksewingi
-    tag: fem.sg.nom
-  inflectedForm: luksewingis
-    tag: fem.pl.nom
-  inflectedForm: luksewingis
-    tag: fem.sg.gen
-  inflectedForm: luksewingin
-    tag: fem.pl.gen
-  inflectedForm: luksewingei
-    tag: fem.sg.dat
-  inflectedForm: luksewingimans
-    tag: fem.pl.dat
-  inflectedForm: luksewingin
-    tag: fem.sg.acc
-  inflectedForm: luksewingins
-    tag: fem.pl.acc
-  inflectedForm: luksewingi
-    tag: neu.sg.nom
-  inflectedForm: luksewingjan
-    tag: neu.sg.nom
-  inflectedForm: luksewingjai
-    tag: neu.pl.nom
-  inflectedForm: luksewingjas
-    tag: neu.sg.gen
-  inflectedForm: luksewingjan
-    tag: neu.pl.gen
-  inflectedForm: luksewingjasmu
-    tag: neu.sg.dat
-  inflectedForm: luksewingjamans
-    tag: neu.pl.dat
-  inflectedForm: luksewingi
-    tag: neu.sg.acc
-  inflectedForm: luksewingjan
-    tag: neu.sg.acc
-  inflectedForm: luksewingjans
-    tag: neu.pl.acc
-  inflectedForm: luksewingjaisis
-    tag: comp.msc.sg.nom
-  inflectedForm: luksewingjaisjai
-    tag: comp.msc.pl.nom
-  inflectedForm: luksewingjaisjas
-    tag: comp.msc.sg.gen
-  inflectedForm: luksewingjaisin
-    tag: comp.msc.pl.gen
-  inflectedForm: luksewingjaisjasmu
-    tag: comp.msc.sg.dat
-  inflectedForm: luksewingjaisimans
-    tag: comp.msc.pl.dat
-  inflectedForm: luksewingjaisin
-    tag: comp.msc.sg.acc
-  inflectedForm: luksewingjaisins
-    tag: comp.msc.pl.acc
-  inflectedForm: luksewingjaisi
-    tag: comp.fem.sg.nom
-  inflectedForm: luksewingjaisjas
-    tag: comp.fem.pl.nom
-  inflectedForm: luksewingjaisjas
-    tag: comp.fem.sg.gen
-  inflectedForm: luksewingjaisjan
-    tag: comp.fem.pl.gen
-  inflectedForm: luksewingjaisjai
-    tag: comp.fem.sg.dat
-  inflectedForm: luksewingjaisjamans
-    tag: comp.fem.pl.dat
-  inflectedForm: luksewingjaisjan
-    tag: comp.fem.sg.acc
-  inflectedForm: luksewingjaisjans
-    tag: comp.fem.pl.acc
-  inflectedForm: luksewingjaisi
-    tag: comp.neu.sg.nom
-  inflectedForm: luksewingjaisjai
-    tag: comp.neu.pl.nom
-  inflectedForm: luksewingjaisjas
-    tag: comp.neu.sg.gen
-  inflectedForm: luksewingjaisin
-    tag: comp.neu.pl.gen
-  inflectedForm: luksewingjaisjasmu
-    tag: comp.neu.sg.dat
-  inflectedForm: luksewingjaisimans
-    tag: comp.neu.pl.dat
-  inflectedForm: luksewingjaisi
-    tag: comp.neu.sg.acc
-  inflectedForm: luksewingjaisins
-    tag: comp.neu.pl.acc
-  inflectedForm: ukaluksewingjaisis
-    tag: superl.msc.sg.nom
-  inflectedForm: ukaluksewingjaisjai
-    tag: superl.msc.pl.nom
-  inflectedForm: ukaluksewingjaisjas
-    tag: superl.msc.sg.gen
-  inflectedForm: ukaluksewingjaisin
-    tag: superl.msc.pl.gen
-  inflectedForm: ukaluksewingjaisjasmu
-    tag: superl.msc.sg.dat
-  inflectedForm: ukaluksewingjaisimans
-    tag: superl.msc.pl.dat
-  inflectedForm: ukaluksewingjaisin
-    tag: superl.msc.sg.acc
-  inflectedForm: ukaluksewingjaisins
-    tag: superl.msc.pl.acc
-  inflectedForm: ukaluksewingjaisi
-    tag: superl.fem.sg.nom
-  inflectedForm: ukaluksewingjaisjas
-    tag: superl.fem.pl.nom
-  inflectedForm: ukaluksewingjaisjas
-    tag: superl.fem.sg.gen
-  inflectedForm: ukaluksewingjaisjan
-    tag: superl.fem.pl.gen
-  inflectedForm: ukaluksewingjaisjai
-    tag: superl.fem.sg.dat
-  inflectedForm: ukaluksewingjaisjamans
-    tag: superl.fem.pl.dat
-  inflectedForm: ukaluksewingjaisjan
-    tag: superl.fem.sg.acc
-  inflectedForm: ukaluksewingjaisjans
-    tag: superl.fem.pl.acc
-  inflectedForm: ukaluksewingjaisi
-    tag: superl.neu.sg.nom
-  inflectedForm: ukaluksewingjaisjai
-    tag: superl.neu.pl.nom
-  inflectedForm: ukaluksewingjaisjas
-    tag: superl.neu.sg.gen
-  inflectedForm: ukaluksewingjaisin
-    tag: superl.neu.pl.gen
-  inflectedForm: ukaluksewingjaisjasmu
-    tag: superl.neu.sg.dat
-  inflectedForm: ukaluksewingjaisimans
-    tag: superl.neu.pl.dat
-  inflectedForm: ukaluksewingjaisi
-    tag: superl.neu.sg.acc
-  inflectedForm: ukaluksewingjaisins
-    tag: superl.neu.pl.acc
-  inflectedForm: luksewingjai
-    tag: adv
-  inflectedForm: luksewingjais
-    tag: adv.comp
-  inflectedForm: ukaluksewingjais
-    tag: adv.superl
   legacy:
     desc: [Luksus drv]
 entry: gailuks
@@ -339814,6 +339641,41 @@ entry: izkabīntun
     tag: part.prf.pss.neu.pl.acc
   legacy:
     desc: [Kabīntun drv]
+entry: izkabītla
+  id: izkabītla
+  pos: noun
+  gender: fem
+  paradigm: 45
+  sense:
+    en: shop sign
+    en: door plaque
+    de: Schild
+    de: Ladenschild
+    de: Steckschild
+    de: Nasenschild
+    de: Aushängetafel
+    lt: iškaba
+    lv: izkārtne
+    pl: szyld
+    ru: вывеска
+  inflectedForm: izkabītla
+    tag: sg.nom
+  inflectedForm: izkabītlas
+    tag: pl.nom
+  inflectedForm: izkabītlas
+    tag: sg.gen
+  inflectedForm: izkabītlan
+    tag: pl.gen
+  inflectedForm: izkabītlai
+    tag: sg.dat
+  inflectedForm: izkabītlamans
+    tag: pl.dat
+  inflectedForm: izkabītlan
+    tag: sg.acc
+  inflectedForm: izkabītlans
+    tag: pl.acc
+  legacy:
+    desc: [kabītwei, iškaba]
 entry: izkaptun
   id: izkaptun
   pos: verb
@@ -551896,6 +551758,206 @@ entry: perleīsnā
     tag: pl.acc
   legacy:
     desc: krāujas perlaisnā [Perlaītun DRV]
+entry: perlāima
+  id: perlāima
+  pos: noun
+  gender: fem
+  paradigm: 45
+  sense:
+    en: luxury
+    de: Luxus
+    de: Pracht
+    lt: prabanga
+    lv: greznums
+    pl: przepych
+    ru: роскошь
+  inflectedForm: perlāima
+    tag: sg.nom
+  inflectedForm: perlāimas
+    tag: pl.nom
+  inflectedForm: perlāimas
+    tag: sg.gen
+  inflectedForm: perlāiman
+    tag: pl.gen
+  inflectedForm: perlāimai
+    tag: sg.dat
+  inflectedForm: perlāimamans
+    tag: pl.dat
+  inflectedForm: perlāiman
+    tag: sg.acc
+  inflectedForm: perlāimans
+    tag: pl.acc
+  legacy:
+    desc: [lāims, perarwi, per lāims, palaima]
+entry: perlāimawingis
+  id: perlāimawingis
+  pos: adj
+  paradigm: 27
+  label: drv
+  sense:
+    en: luxurious
+    de: prunkvoll
+    lt: ištaigingas
+    lt: prabangus
+    lv: grezns
+    pl: przepyszny
+    ru: роскошный
+  inflectedForm: perlāimawingis
+    tag: msc.sg.nom
+  inflectedForm: perlāimawingjai
+    tag: msc.pl.nom
+  inflectedForm: perlāimawingjas
+    tag: msc.sg.gen
+  inflectedForm: perlāimawingjan
+    tag: msc.pl.gen
+  inflectedForm: perlāimawingjasmu
+    tag: msc.sg.dat
+  inflectedForm: perlāimawingjamans
+    tag: msc.pl.dat
+  inflectedForm: perlāimawingjan
+    tag: msc.sg.acc
+  inflectedForm: perlāimawingjans
+    tag: msc.pl.acc
+  inflectedForm: perlāimawingi
+    tag: fem.sg.nom
+  inflectedForm: perlāimawingis
+    tag: fem.pl.nom
+  inflectedForm: perlāimawingis
+    tag: fem.sg.gen
+  inflectedForm: perlāimawingin
+    tag: fem.pl.gen
+  inflectedForm: perlāimawingei
+    tag: fem.sg.dat
+  inflectedForm: perlāimawingimans
+    tag: fem.pl.dat
+  inflectedForm: perlāimawingin
+    tag: fem.sg.acc
+  inflectedForm: perlāimawingins
+    tag: fem.pl.acc
+  inflectedForm: perlāimawingi
+    tag: neu.sg.nom
+  inflectedForm: perlāimawingjan
+    tag: neu.sg.nom
+  inflectedForm: perlāimawingjai
+    tag: neu.pl.nom
+  inflectedForm: perlāimawingjas
+    tag: neu.sg.gen
+  inflectedForm: perlāimawingjan
+    tag: neu.pl.gen
+  inflectedForm: perlāimawingjasmu
+    tag: neu.sg.dat
+  inflectedForm: perlāimawingjamans
+    tag: neu.pl.dat
+  inflectedForm: perlāimawingi
+    tag: neu.sg.acc
+  inflectedForm: perlāimawingjan
+    tag: neu.sg.acc
+  inflectedForm: perlāimawingjans
+    tag: neu.pl.acc
+  inflectedForm: perlāimawingjaisis
+    tag: comp.msc.sg.nom
+  inflectedForm: perlāimawingjaisjai
+    tag: comp.msc.pl.nom
+  inflectedForm: perlāimawingjaisjas
+    tag: comp.msc.sg.gen
+  inflectedForm: perlāimawingjaisin
+    tag: comp.msc.pl.gen
+  inflectedForm: perlāimawingjaisjasmu
+    tag: comp.msc.sg.dat
+  inflectedForm: perlāimawingjaisimans
+    tag: comp.msc.pl.dat
+  inflectedForm: perlāimawingjaisin
+    tag: comp.msc.sg.acc
+  inflectedForm: perlāimawingjaisins
+    tag: comp.msc.pl.acc
+  inflectedForm: perlāimawingjaisi
+    tag: comp.fem.sg.nom
+  inflectedForm: perlāimawingjaisjas
+    tag: comp.fem.pl.nom
+  inflectedForm: perlāimawingjaisjas
+    tag: comp.fem.sg.gen
+  inflectedForm: perlāimawingjaisjan
+    tag: comp.fem.pl.gen
+  inflectedForm: perlāimawingjaisjai
+    tag: comp.fem.sg.dat
+  inflectedForm: perlāimawingjaisjamans
+    tag: comp.fem.pl.dat
+  inflectedForm: perlāimawingjaisjan
+    tag: comp.fem.sg.acc
+  inflectedForm: perlāimawingjaisjans
+    tag: comp.fem.pl.acc
+  inflectedForm: perlāimawingjaisi
+    tag: comp.neu.sg.nom
+  inflectedForm: perlāimawingjaisjai
+    tag: comp.neu.pl.nom
+  inflectedForm: perlāimawingjaisjas
+    tag: comp.neu.sg.gen
+  inflectedForm: perlāimawingjaisin
+    tag: comp.neu.pl.gen
+  inflectedForm: perlāimawingjaisjasmu
+    tag: comp.neu.sg.dat
+  inflectedForm: perlāimawingjaisimans
+    tag: comp.neu.pl.dat
+  inflectedForm: perlāimawingjaisi
+    tag: comp.neu.sg.acc
+  inflectedForm: perlāimawingjaisins
+    tag: comp.neu.pl.acc
+  inflectedForm: ukaperlāimawingjaisis
+    tag: superl.msc.sg.nom
+  inflectedForm: ukaperlāimawingjaisjai
+    tag: superl.msc.pl.nom
+  inflectedForm: ukaperlāimawingjaisjas
+    tag: superl.msc.sg.gen
+  inflectedForm: ukaperlāimawingjaisin
+    tag: superl.msc.pl.gen
+  inflectedForm: ukaperlāimawingjaisjasmu
+    tag: superl.msc.sg.dat
+  inflectedForm: ukaperlāimawingjaisimans
+    tag: superl.msc.pl.dat
+  inflectedForm: ukaperlāimawingjaisin
+    tag: superl.msc.sg.acc
+  inflectedForm: ukaperlāimawingjaisins
+    tag: superl.msc.pl.acc
+  inflectedForm: ukaperlāimawingjaisi
+    tag: superl.fem.sg.nom
+  inflectedForm: ukaperlāimawingjaisjas
+    tag: superl.fem.pl.nom
+  inflectedForm: ukaperlāimawingjaisjas
+    tag: superl.fem.sg.gen
+  inflectedForm: ukaperlāimawingjaisjan
+    tag: superl.fem.pl.gen
+  inflectedForm: ukaperlāimawingjaisjai
+    tag: superl.fem.sg.dat
+  inflectedForm: ukaperlāimawingjaisjamans
+    tag: superl.fem.pl.dat
+  inflectedForm: ukaperlāimawingjaisjan
+    tag: superl.fem.sg.acc
+  inflectedForm: ukaperlāimawingjaisjans
+    tag: superl.fem.pl.acc
+  inflectedForm: ukaperlāimawingjaisi
+    tag: superl.neu.sg.nom
+  inflectedForm: ukaperlāimawingjaisjai
+    tag: superl.neu.pl.nom
+  inflectedForm: ukaperlāimawingjaisjas
+    tag: superl.neu.sg.gen
+  inflectedForm: ukaperlāimawingjaisin
+    tag: superl.neu.pl.gen
+  inflectedForm: ukaperlāimawingjaisjasmu
+    tag: superl.neu.sg.dat
+  inflectedForm: ukaperlāimawingjaisimans
+    tag: superl.neu.pl.dat
+  inflectedForm: ukaperlāimawingjaisi
+    tag: superl.neu.sg.acc
+  inflectedForm: ukaperlāimawingjaisins
+    tag: superl.neu.pl.acc
+  inflectedForm: perlāimawingjai
+    tag: adv
+  inflectedForm: perlāimawingjais
+    tag: adv.comp
+  inflectedForm: ukaperlāimawingjais
+    tag: adv.superl
+  legacy:
+    desc: [Luksus drv]
 entry: perlānke
   id: perlānke
   label: variantSkeleton
