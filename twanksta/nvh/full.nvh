@@ -141679,6 +141679,70 @@ entry: deglē
     tag: pl.acc
   legacy:
     desc: [Degtwei drv Nx]
+entry: degtuwenīks
+  id: degtuwenīks
+  pos: noun
+  gender: masc
+  paradigm: 32
+  label: drv
+  sense:
+    en: lamplighter
+    de: Laternenanzünder
+    lt: žibintininkas
+    lv: laternieks
+    pl: latarnik
+    ru: фонарщик
+  inflectedForm: degtuwenīks
+    tag: sg.nom
+  inflectedForm: degtuwenīkai
+    tag: pl.nom
+  inflectedForm: degtuwenīkas
+    tag: sg.gen
+  inflectedForm: degtuwenīkan
+    tag: pl.gen
+  inflectedForm: degtuwenīku
+    tag: sg.dat
+  inflectedForm: degtuwenīkamans
+    tag: pl.dat
+  inflectedForm: degtuwenīkan
+    tag: sg.acc
+  inflectedForm: degtuwenīkans
+    tag: pl.acc
+  legacy:
+    desc: [Latērni drv]
+entry: degtuwi
+  id: degtuwi
+  pos: noun
+  gender: fem
+  paradigm: 52
+  sense:
+    en: lantern
+    de: Leuchter
+    lt: žibintas
+    lv: laterna
+    lv: lukturis
+    pl: latarnia
+    pl: kaganiec (kaganek)
+    ru: фонарь
+    ru: светильник
+  inflectedForm: degtuwi
+    tag: sg.nom
+  inflectedForm: degtuwis
+    tag: pl.nom
+  inflectedForm: degtuwis
+    tag: sg.gen
+  inflectedForm: degtuwin
+    tag: pl.gen
+  inflectedForm: degtuwei
+    tag: sg.dat
+  inflectedForm: degtuwimans
+    tag: pl.dat
+  inflectedForm: degtuwin
+    tag: sg.acc
+  inflectedForm: degtuwins
+    tag: pl.acc
+  legacy:
+    desc: [degtwei]
 entry: degtwei
   id: degtwei
   pos: verb
@@ -438196,70 +438260,6 @@ entry: lattigalisks
     tag: adv.superl
   legacy:
     desc: [Lattigala drv]
-entry: latērni
-  id: latērni
-  pos: noun
-  gender: fem
-  paradigm: 52
-  label: MK
-  sense:
-    en: lantern
-    de: Leuchter
-    lt: žibintas
-    lv: laterna
-    lv: lukturis
-    pl: latarnia
-    pl: kaganiec (kaganek)
-    ru: светильник
-  inflectedForm: latērni
-    tag: sg.nom
-  inflectedForm: latērnis
-    tag: pl.nom
-  inflectedForm: latērnis
-    tag: sg.gen
-  inflectedForm: latērnin
-    tag: pl.gen
-  inflectedForm: latērnei
-    tag: sg.dat
-  inflectedForm: latērnimans
-    tag: pl.dat
-  inflectedForm: latērnin
-    tag: sg.acc
-  inflectedForm: latērnins
-    tag: pl.acc
-  legacy:
-    desc: [Laterne MK]
-entry: latērniks
-  id: latērniks
-  pos: noun
-  gender: masc
-  paradigm: 32
-  label: drv
-  sense:
-    en: lamplighter
-    de: Laternenanzünder
-    lt: žibintininkas
-    lv: laternieks
-    pl: latarnik
-    ru: фонарщик
-  inflectedForm: latērniks
-    tag: sg.nom
-  inflectedForm: latērnikai
-    tag: pl.nom
-  inflectedForm: latērnikas
-    tag: sg.gen
-  inflectedForm: latērnikan
-    tag: pl.gen
-  inflectedForm: latērniku
-    tag: sg.dat
-  inflectedForm: latērnikamans
-    tag: pl.dat
-  inflectedForm: latērnikan
-    tag: sg.acc
-  inflectedForm: latērnikans
-    tag: pl.acc
-  legacy:
-    desc: [Latērni drv]
 entry: latīnisks
   id: latīnisks
   pos: adj
@@ -456316,6 +456316,34 @@ entry: wēls
     tag: adv.superl
   legacy:
     desc: aj [vēls + vėlus + Weltun MK]
+entry: latērni
+  id: latērni
+  paradigm: 52
+  label: MK
+  sense:
+    en: lantern
+    de: Leuchter
+    lt: žibintas
+    lv: laterna
+    lv: lukturis
+    pl: latarnia
+    pl: kaganiec (kaganek)
+    ru: светильник
+  legacy:
+    desc: [Laterne MK]
+entry: latērniks
+  id: latērniks
+  paradigm: 32
+  label: drv
+  sense:
+    en: lamplighter
+    de: Laternenanzünder
+    lt: žibintininkas
+    lv: laternieks
+    pl: latarnik
+    ru: фонарщик
+  legacy:
+    desc: [Latērni drv]
 entry: panzdaumanis
   id: panzdaumanis
   pos: adj

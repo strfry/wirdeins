@@ -37221,6 +37221,38 @@ entry: deglē
     ru: пепелище
   legacy:
     desc: [Degtwei drv Nx]
+entry: degtuwenīks
+  id: degtuwenīks
+  pos: noun
+  gender: masc
+  paradigm: 32
+  label: drv
+  sense:
+    en: lamplighter
+    de: Laternenanzünder
+    lt: žibintininkas
+    lv: laternieks
+    pl: latarnik
+    ru: фонарщик
+  legacy:
+    desc: [Latērni drv]
+entry: degtuwi
+  id: degtuwi
+  pos: noun
+  gender: fem
+  paradigm: 52
+  sense:
+    en: lantern
+    de: Leuchter
+    lt: žibintas
+    lv: laterna
+    lv: lukturis
+    pl: latarnia
+    pl: kaganiec (kaganek)
+    ru: фонарь
+    ru: светильник
+  legacy:
+    desc: [degtwei]
 entry: degtwei
   id: degtwei
   pos: verb
@@ -101240,38 +101272,6 @@ entry: lattigalisks
     ru: латгальский
   legacy:
     desc: [Lattigala drv]
-entry: latērni
-  id: latērni
-  pos: noun
-  gender: fem
-  paradigm: 52
-  label: MK
-  sense:
-    en: lantern
-    de: Leuchter
-    lt: žibintas
-    lv: laterna
-    lv: lukturis
-    pl: latarnia
-    pl: kaganiec (kaganek)
-    ru: светильник
-  legacy:
-    desc: [Laterne MK]
-entry: latērniks
-  id: latērniks
-  pos: noun
-  gender: masc
-  paradigm: 32
-  label: drv
-  sense:
-    en: lamplighter
-    de: Laternenanzünder
-    lt: žibintininkas
-    lv: laternieks
-    pl: latarnik
-    ru: фонарщик
-  legacy:
-    desc: [Latērni drv]
 entry: latīnisks
   id: latīnisks
   pos: adj
@@ -105652,6 +105652,34 @@ entry: wēls
     ru: поздний
   legacy:
     desc: aj [vēls + vėlus + Weltun MK]
+entry: latērni
+  id: latērni
+  paradigm: 52
+  label: MK
+  sense:
+    en: lantern
+    de: Leuchter
+    lt: žibintas
+    lv: laterna
+    lv: lukturis
+    pl: latarnia
+    pl: kaganiec (kaganek)
+    ru: светильник
+  legacy:
+    desc: [Laterne MK]
+entry: latērniks
+  id: latērniks
+  paradigm: 32
+  label: drv
+  sense:
+    en: lamplighter
+    de: Laternenanzünder
+    lt: žibintininkas
+    lv: laternieks
+    pl: latarnik
+    ru: фонарщик
+  legacy:
+    desc: [Latērni drv]
 entry: panzdaumanis
   id: panzdaumanis
   pos: adj
