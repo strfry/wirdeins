@@ -385493,39 +385493,6 @@ entry: kladiklammers
     tag: pl.acc
   legacy:
     desc: [Heftklammer MK]
-entry: klakstaspannu
-  id: klakstaspannu
-  pos: noun
-  gender: neut
-  paradigm: 44
-  label: MK
-  label: DRV
-  sense:
-    en: purgatory
-    de: Fegefeuer
-    lt: skaistykla
-    lv: purgatorijs
-    lv: šķīstītava
-    pl: czyściec
-    ru: чистилище
-  inflectedForm: klakstaspannu
-    tag: sg.nom
-  inflectedForm: klakstaspannu
-    tag: pl.nom
-  inflectedForm: klakstaspannus
-    tag: sg.gen
-  inflectedForm: klakstaspannus
-    tag: pl.gen
-  inflectedForm: klakstaspannu
-    tag: sg.dat
-  inflectedForm: klakstaspannu
-    tag: pl.dat
-  inflectedForm: klakstaspannu
-    tag: sg.acc
-  inflectedForm: klakstaspannu
-    tag: pl.acc
-  legacy:
-    desc: [Klakstā, Pannu DRV, Fegefeuer MK]
 entry: klammers
   id: klammers
   pos: noun
@@ -388329,6 +388296,39 @@ entry: klaūwiks
     tag: pl.acc
   legacy:
     desc: [Klaūtun + Schalter MK]
+entry: klekstaspannu
+  id: klekstaspannu
+  pos: noun
+  gender: neut
+  paradigm: 44
+  label: MK
+  label: DRV
+  sense:
+    en: purgatory
+    de: Fegefeuer
+    lt: skaistykla
+    lv: purgatorijs
+    lv: šķīstītava
+    pl: czyściec
+    ru: чистилище
+  inflectedForm: klekstaspannu
+    tag: sg.nom
+  inflectedForm: klekstaspannu
+    tag: pl.nom
+  inflectedForm: klekstaspannus
+    tag: sg.gen
+  inflectedForm: klekstaspannus
+    tag: pl.gen
+  inflectedForm: klekstaspannu
+    tag: sg.dat
+  inflectedForm: klekstaspannu
+    tag: pl.dat
+  inflectedForm: klekstaspannu
+    tag: sg.acc
+  inflectedForm: klekstaspannu
+    tag: pl.acc
+  legacy:
+    desc: [Klekstā, Pannu DRV, Fegefeuer MK]
 entry: klekstā
   id: klekstā
   pos: noun
@@ -435865,6 +435865,21 @@ entry: leksiki
     tag: pl.acc
   legacy:
     desc: [Lexik MK]
+entry: klakstaspannu
+  id: klakstaspannu
+  paradigm: 44
+  label: MK
+  label: DRV
+  sense:
+    en: purgatory
+    de: Fegefeuer
+    lt: skaistykla
+    lv: purgatorijs
+    lv: šķīstītava
+    pl: czyściec
+    ru: чистилище
+  legacy:
+    desc: [Klakstā, Pannu DRV, Fegefeuer MK]
 entry: laktōzi
   id: laktōzi
   pos: noun

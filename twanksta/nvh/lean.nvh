@@ -87501,23 +87501,6 @@ entry: kladiklammers
     tag: sg.gen
   legacy:
     desc: [Heftklammer MK]
-entry: klakstaspannu
-  id: klakstaspannu
-  pos: noun
-  gender: neut
-  paradigm: 44
-  label: MK
-  label: DRV
-  sense:
-    en: purgatory
-    de: Fegefeuer
-    lt: skaistykla
-    lv: purgatorijs
-    lv: šķīstītava
-    pl: czyściec
-    ru: чистилище
-  legacy:
-    desc: [Klakstā, Pannu DRV, Fegefeuer MK]
 entry: klammers
   id: klammers
   pos: noun
@@ -88087,6 +88070,23 @@ entry: klaūwiks
     ru: выключатель
   legacy:
     desc: [Klaūtun + Schalter MK]
+entry: klekstaspannu
+  id: klekstaspannu
+  pos: noun
+  gender: neut
+  paradigm: 44
+  label: MK
+  label: DRV
+  sense:
+    en: purgatory
+    de: Fegefeuer
+    lt: skaistykla
+    lv: purgatorijs
+    lv: šķīstītava
+    pl: czyściec
+    ru: чистилище
+  legacy:
+    desc: [Klekstā, Pannu DRV, Fegefeuer MK]
 entry: klekstā
   id: klekstā
   pos: noun
@@ -100577,6 +100577,21 @@ entry: leksiki
     ru: лексика
   legacy:
     desc: [Lexik MK]
+entry: klakstaspannu
+  id: klakstaspannu
+  paradigm: 44
+  label: MK
+  label: DRV
+  sense:
+    en: purgatory
+    de: Fegefeuer
+    lt: skaistykla
+    lv: purgatorijs
+    lv: šķīstītava
+    pl: czyściec
+    ru: чистилище
+  legacy:
+    desc: [Klakstā, Pannu DRV, Fegefeuer MK]
 entry: laktōzi
   id: laktōzi
   pos: noun
