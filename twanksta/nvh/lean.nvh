@@ -49553,6 +49553,48 @@ entry: ebmussitwei
     ru: обомшеть
   legacy:
     desc: [Mussan drv]
+entry: ebmēlintun
+  id: ebmēlintun
+  pos: verb
+  paradigm: 85
+  label: drv
+  sense:
+    en: to blot
+    en: to smear
+    en: to smudge tr
+    de: beschmieren (beschmutzen)
+    de: beschmutzen
+    de: beflecken
+    lt: sutepti
+    lv: sasmērēt
+    lv: traipīt
+    pl: brudzić
+    pl: wybrudzić
+    pl: zbrukać
+    pl: hańbić
+    ru: запачкать
+    ru: пачкать
+    ru: запятнать
+  legacy:
+    desc: [Mēlins drv]
+entry: ebmēlintun si
+  id: ebmēlintun_si
+  pos: verb
+  paradigm: 85
+  label: drv
+  sense:
+    en: to dirty oneself
+    en: to soil i
+    de: beschmutzen sich
+    lt: susitepti
+    lv: nosmērēties
+    pl: brudzić sobie
+    pl: wybrudzić sobie
+    ru: пачкаться
+    ru: запачкаться
+    ru: оскверняться
+  legacy:
+    desc: [Ebmēlintun drv]
 entry: ebmēntiks
   id: ebmēntiks
   pos: noun
@@ -49648,48 +49690,6 @@ entry: ebmīglintun
     ru: помрачить
   legacy:
     desc: [Miglā drv MK]
-entry: ebmīlintun
-  id: ebmīlintun
-  pos: verb
-  paradigm: 85
-  label: drv
-  sense:
-    en: to blot
-    en: to smear
-    en: to smudge tr
-    de: beschmieren (beschmutzen)
-    de: beschmutzen
-    de: beflecken
-    lt: sutepti
-    lv: sasmērēt
-    lv: traipīt
-    pl: brudzić
-    pl: wybrudzić
-    pl: zbrukać
-    pl: hańbić
-    ru: запачкать
-    ru: пачкать
-    ru: запятнать
-  legacy:
-    desc: [Mīlins drv]
-entry: ebmīlintun si
-  id: ebmīlintun_si
-  pos: verb
-  paradigm: 85
-  label: drv
-  sense:
-    en: to dirty oneself
-    en: to soil i
-    de: beschmutzen sich
-    lt: susitepti
-    lv: nosmērēties
-    pl: brudzić sobie
-    pl: wybrudzić sobie
-    ru: пачкаться
-    ru: запачкаться
-    ru: оскверняться
-  legacy:
-    desc: [Ebmīlintun drv]
 entry: ebnāgintun
   id: ebnāgintun
   pos: verb
@@ -112893,6 +112893,7 @@ entry: miksītwei
     en: to stutter
     de: stottern
     lt: miksėti
+    lt: mikčioti
     lt: marmėti (nesuprantamai)
     lv: stostīties
     lv: murmināt (nesaprotami)
@@ -115827,12 +115828,18 @@ entry: mēlins
   label: VM
   sense:
     en: dirty
+    en: dark-blue
     de: schmutzig
+    de: dunkelblau
     lt: purvinas
+    lt: tamsiai mėlynas
     lv: netīrs
     lv: dubļains
+    lv: tumši zils
     pl: brudny
+    pl: ciemnoniebieski
     ru: грязный
+    ru: темно-синий
   legacy:
     desc: aj [mīlinan 103 VM]
 entry: mēnseniks
@@ -116383,6 +116390,46 @@ entry: mīlis
     ru: милее
   legacy:
     desc: av cp [mijls 89]
+entry: ebmīlintun
+  id: ebmīlintun
+  paradigm: 85
+  label: drv
+  sense:
+    en: to blot
+    en: to smear
+    en: to smudge tr
+    de: beschmieren (beschmutzen)
+    de: beschmutzen
+    de: beflecken
+    lt: sutepti
+    lv: sasmērēt
+    lv: traipīt
+    pl: brudzić
+    pl: wybrudzić
+    pl: zbrukać
+    pl: hańbić
+    ru: запачкать
+    ru: пачкать
+    ru: запятнать
+  legacy:
+    desc: [Mīlins drv]
+entry: ebmīlintun si
+  id: ebmīlintun_si
+  paradigm: 85
+  label: drv
+  sense:
+    en: to dirty oneself
+    en: to soil i
+    de: beschmutzen sich
+    lt: susitepti
+    lv: nosmērēties
+    pl: brudzić sobie
+    pl: wybrudzić sobie
+    ru: пачкаться
+    ru: запачкаться
+    ru: оскверняться
+  legacy:
+    desc: [Ebmīlintun drv]
 entry: mīlingis
   id: mīlingis
   pos: adj
