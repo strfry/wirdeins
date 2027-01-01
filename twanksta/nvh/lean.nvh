@@ -5315,20 +5315,6 @@ entry: Mētas
     ru: Нецко
   legacy:
     desc: nom pl tantum f; azzaran [Meten 1396, Methis 1418 MK]
-entry: Mīnga
-  id: Mīnga
-  pos: noun
-  gender: fem
-  paradigm: 45
-  sense:
-    en: Munich
-    de: München
-    lt: Miunchenas
-    lv: Minhene
-    pl: Monachium
-    ru: Мюнхен
-  legacy:
-    desc: [Minga]
 entry: Mīta
   id: Mīta
   pos: noun
@@ -180210,17 +180196,6 @@ entry: zalwijja
     ru: шалфей
   legacy:
     desc: [salvī MK]
-entry: zambraūka
-  id: zambraūka
-  pos: noun
-  gender: fem
-  paradigm: 45
-  sense:
-    lt: stumbražolė
-    ru: зубровка
-  legacy:
-    desc: [zambrs, зуброўка]
-    article: <p>Kitāi emnes: Mērgan zālis, Māras zālis, zambrazālis.</p>\n<p>Miksiskai en Prūsai: margengras</p>
 entry: zambrs
   id: zambrs
   pos: noun
